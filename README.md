@@ -17,9 +17,5 @@ data/kecamatan.geojson | kecamatan.csv   salinan untuk diunduh
 build_data.py         skrip menggabungkan GeoJSON QGIS + file Excel
 ```
 
-## Menjalankan lokal
-Cukup buka `index.html`, atau jalankan server sederhana: `python -m http.server 8000` lalu buka http://localhost:8000.
-Peta, font, dan peta dasar membutuhkan internet (Leaflet & tile dimuat dari CDN).
-
 ## Catatan
 Data taman berupa jumlah per kecamatan (bukan koordinat tiap taman), sehingga simbol taman diletakkan di titik pusat kecamatan.
