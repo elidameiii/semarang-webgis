@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebGIS Taman Kota Semarang 2024–2025</title>
+  <meta name="description" content="Pemetaan persebaran taman kota terhadap jumlah penduduk di Kota Semarang tahun 2024–2025. Peta interaktif, grafik, dan data per kecamatan.">
+  <meta name="theme-color" content="#0e6330">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-home">
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-8"/><path d="M12 14c-4 0-7-3-7-7 4 0 7 3 7 7Z"/><path d="M12 14c4 0 7-3 7-7-4 0-7 3-7 7Z"/></svg>
+      </span>
+      <span>WebGIS Taman Kota<small>Kota Semarang · 2024–2025</small></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="peta.html">Peta Digital</a></li>
+      <li><a href="data.html">Rekap Data</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <button class="icon-btn theme-toggle" data-theme-toggle type="button" aria-pressed="false" aria-label="Ganti mode tampilan">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="icon-btn nav__burger" data-nav-toggle type="button" aria-expanded="false" aria-label="Buka menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="judul">
+    <div class="wrap hero__grid">
+      <div>
+        <h1 id="judul">Pemetaan Persebaran <em>Taman Kota</em> terhadap Jumlah Penduduk di Kota Semarang</h1>
+        <p class="hero__lead">Peta ini membandingkan jumlah taman kota dengan jumlah penduduk di 16 kecamatan Kota Semarang pada tahun 2024 dan 2025.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="peta.html">Buka Peta Digital</a>
+          <a class="btn btn--ghost" href="data.html">Lihat Rekap Data</a>
+        </div>
+      </div>
+
+      <!-- peta mini interaktif -->
+      <div class="mini" aria-label="Pratinjau peta mini">
+        <div class="mini__bar">
+          <span class="mini__title" id="miniTitle">Jumlah taman · 2025</span>
+          <div class="seg" role="group" aria-label="Pilih tahun pratinjau">
+            <button type="button" data-year="2024" aria-pressed="false">2024</button>
+            <button type="button" data-year="2025" aria-pressed="true">2025</button>
+          </div>
+        </div>
+        <svg class="mini__map" id="miniMap" role="img" aria-label="Peta mini kecamatan di Kota Semarang berdasarkan jumlah taman"></svg>
+        <div class="mini__foot">
+          <div class="mini__readout" id="miniReadout">Arahkan kursor ke kecamatan</div>
+          <div class="mini__legend" id="miniLegend" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="penelitian">
+    <div class="judul-seksi">
+      <h2>Tentang penelitian</h2>
+    </div>
+    <div class="kartu kartu--lebar">
+      <p>Taman kota merupakan bagian dari ruang terbuka hijau perkotaan yang dimanfaatkan masyarakat untuk bersantai, berolahraga, bermain, dan berkumpul. Namun, jumlah taman yang tersedia belum tentu menunjukkan persebaran yang merata.</p>
+      <p>Penelitian ini bertujuan memetakan persebaran taman kota terhadap jumlah penduduk di 16 kecamatan Kota Semarang tahun 2024&ndash;2025 menggunakan WebGIS. Selama periode tersebut, jumlah penduduk bertambah dari 1.708.833 menjadi 1.722.421 jiwa, dan jumlah taman yang dikelola Disperkim naik dari 131 menjadi 135.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="data">
+    <div class="judul-seksi">
+      <h2>Data yang digunakan</h2>
+    </div>
+    <div class="kartu-grid kartu-grid--3">
+      <div class="kartu"><h3>Batas kecamatan</h3><p>Shapefile batas 16 kecamatan dari LapakGIS, diolah dengan QGIS.</p></div>
+      <div class="kartu"><h3>Jumlah taman</h3><p>Taman yang dikelola Disperkim per kecamatan tahun 2024&ndash;2025, dari BPS Kota Semarang.</p></div>
+      <div class="kartu"><h3>Jumlah penduduk</h3><p>Penduduk dan luas wilayah per kecamatan tahun 2024&ndash;2025, dari BPS Kota Semarang.</p></div>
+    </div>
+    <p class="note note--lebar">Hasil pemetaan tidak secara langsung menentukan kecukupan taman di suatu kecamatan, karena penilaian tersebut memerlukan data tambahan seperti luas taman, aksesibilitas, dan jangkauan pelayanan.</p>
+  </section>
+
+  <section class="section wrap" id="jelajah">
+    <div class="judul-seksi"><h2>Jelajahi</h2></div>
+    <div class="kartu-grid kartu-grid--2">
+      <a class="kartu kartu--link" href="peta.html"><h3>Peta Digital</h3><p>Persebaran taman kota dan jumlah penduduk per kecamatan dalam bentuk peta interaktif.</p><span>Buka peta &rarr;</span></a>
+      <a class="kartu kartu--link" href="data.html"><h3>Rekap Data</h3><p>Data penduduk, data taman kota, dan perbandingannya per kecamatan.</p><span>Lihat data &rarr;</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span>© 2026 · WebGIS Pemetaan Persebaran Taman Kota terhadap Jumlah Penduduk, Kota Semarang 2024–2025</span>
+    <span><a href="tentang.html">Metode &amp; sumber data</a> · <a href="kontak.html">Kontak</a></span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="data/kecamatan.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+<script src="assets/js/animasi.js"></script>
+</body>
+</html>
